@@ -1,8 +1,8 @@
 {
  "_comment": "External-involvement for Slack queue requests. Keyed by Slack message-ts, thread-ts, AND Asana task gid (pipeline falls back ts->gid). external=true => a Premium Blend person escalated the request to a team outside PB (Sprinklr support/product/engineering, Netflix MarTech/MarData via !oncall martech-mardata-support, or another Netflix access team). 286 Slack threads + 10 Gmail-reactivation orphan tasks, read 2026-10-29. Regenerate when intake grows.",
- "_slack_threads": 286,
+ "_slack_threads": 332,
  "_orphan_tasks": 10,
- "_map_entries": 599,
+ "_map_entries": 696,
  "1781511879.459839": {
   "external": false,
   "team": "",
@@ -2997,5 +2997,490 @@
   "external": false,
   "team": "",
   "evidence": "Gmail reactivation (Kristina Myers kristina@thesource.social); Marshall reactivated directly; read 2026-10-29"
+ },
+ "1793606823.752769": {
+  "external": true,
+  "team": "Sprinklr Support",
+  "evidence": "Varsha (PB) wrote \"I have reached out to Sprinklr support\" re Persona/Favorites and \"validating backed with the product team\"; read 2026-11-30"
+ },
+ "1220130167151606": {
+  "external": true,
+  "team": "Sprinklr Support",
+  "evidence": "Varsha (PB) wrote \"I have reached out to Sprinklr support\" re Persona/Favorites and \"validating backed with the product team\"; read 2026-11-30"
+ },
+ "1793645665.886529": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) added Colgate to Brand Partner custom field directly; read 2026-11-30"
+ },
+ "1220148295847546": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) added Colgate to Brand Partner custom field directly; read 2026-11-30"
+ },
+ "1793655193.930399": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) reactivated accounts and mirrored permissions of reference user; read 2026-11-30"
+ },
+ "1220152642214251": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) reactivated accounts and mirrored permissions of reference user; read 2026-11-30"
+ },
+ "1793699242.027939": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1220168392441763": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1793715388.987389": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) investigating untagged Movie ID; plans naming-convention config and back-tagging internally; read 2026-11-30"
+ },
+ "1220175740992157": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) investigating untagged Movie ID; plans naming-convention config and back-tagging internally; read 2026-11-30"
+ },
+ "1793818157.946619": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) asked requester for current report/metrics to review internally; no escalation; read 2026-11-30"
+ },
+ "1220227576062550": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) asked requester for current report/metrics to review internally; no escalation; read 2026-11-30"
+ },
+ "1793822071.155299": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1220235184454360": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1793830829.710619": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1220235364714529": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1793836497.152249": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) reactivated account, gave dashboard link; no escalation; read 2026-11-30"
+ },
+ "1220237629169304": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) reactivated account, gave dashboard link; no escalation; read 2026-11-30"
+ },
+ "1793866233.256249": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) reactivated access directly; read 2026-11-30"
+ },
+ "1220246320856350": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) reactivated access directly; read 2026-11-30"
+ },
+ "1793878007.725259": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) explained widget demographics; re-validated no post-level demographics; no escalation; read 2026-11-30"
+ },
+ "1220254049854841": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) explained widget demographics; re-validated no post-level demographics; no escalation; read 2026-11-30"
+ },
+ "1793887219.880549": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) validated internally, explained metric mapping, PB fixing custom metric; no Sprinklr/outside escalation; read 2026-11-30"
+ },
+ "1220258768744740": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) validated internally, explained metric mapping, PB fixing custom metric; no Sprinklr/outside escalation; read 2026-11-30"
+ },
+ "1220259630121538": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) validated internally, explained metric mapping, PB fixing custom metric; no Sprinklr/outside escalation; read 2026-11-30"
+ },
+ "1793892981.139949": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) updated new user access to match reference user; read 2026-11-30"
+ },
+ "1220267058797545": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) updated new user access to match reference user; read 2026-11-30"
+ },
+ "1793910594.931729": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1220283758598808": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1793914994.569479": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) reactivated lapsed access directly; read 2026-11-30"
+ },
+ "1220285564366168": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) reactivated lapsed access directly; read 2026-11-30"
+ },
+ "1794193615.390029": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) explained trended vs lifetime widget logic; requester satisfied; read 2026-11-30"
+ },
+ "1220340547562127": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) explained trended vs lifetime widget logic; requester satisfied; read 2026-11-30"
+ },
+ "1794220340.163009": {
+  "external": true,
+  "team": "Netflix MarTech/MarData",
+  "evidence": "Varsha (PB) paged !oncall martech-mardata-support; Netflix on-call engineers investigated; read 2026-11-30"
+ },
+ "1220349708222796": {
+  "external": true,
+  "team": "Netflix MarTech/MarData",
+  "evidence": "Varsha (PB) paged !oncall martech-mardata-support; Netflix on-call engineers investigated; read 2026-11-30"
+ },
+ "1794235085.264859": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1220357796998215": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1794307031.607799": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1220388180464266": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1794315626.033399": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1220391961206596": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1794333066.937639": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1220406313104522": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1794339323.086079": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) answered how-to with help-article link; read 2026-11-30"
+ },
+ "1220407052164206": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) answered how-to with help-article link; read 2026-11-30"
+ },
+ "1794344645.091339": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) updated permissions to match reference user; read 2026-11-30"
+ },
+ "1220409865517904": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) updated permissions to match reference user; read 2026-11-30"
+ },
+ "1794350564.998349": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) added Placement filter to dashboard after checking with PB colleague; read 2026-11-30"
+ },
+ "1220412597400340": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) added Placement filter to dashboard after checking with PB colleague; read 2026-11-30"
+ },
+ "1794391598.110109": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) reactivated account after 90-day inactivity lock; read 2026-11-30"
+ },
+ "1220428534432584": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) reactivated account after 90-day inactivity lock; read 2026-11-30"
+ },
+ "1794391605.430189": {
+  "external": false,
+  "team": "",
+  "evidence": "Duplicate message of locked-account request; only bot auto-reply, no PB escalation; read 2026-11-30"
+ },
+ "1220428534432457": {
+  "external": false,
+  "team": "",
+  "evidence": "Duplicate message of locked-account request; only bot auto-reply, no PB escalation; read 2026-11-30"
+ },
+ "1794401317.647839": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1220433032332303": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1794472951.089609": {
+  "external": true,
+  "team": "Sprinklr Support",
+  "evidence": "Varsha (PB) added requester to support thread for Sprinklr tech team; Marshall (PB) offered to follow up on support ticket; read 2026-11-30"
+ },
+ "1220476634941321": {
+  "external": true,
+  "team": "Sprinklr Support",
+  "evidence": "Varsha (PB) added requester to support thread for Sprinklr tech team; Marshall (PB) offered to follow up on support ticket; read 2026-11-30"
+ },
+ "1794477396.739959": {
+  "external": false,
+  "team": "",
+  "evidence": "PB granted Editorial permissions after Netflix FTE approval; no outside escalation; read 2026-11-30"
+ },
+ "1220481453650829": {
+  "external": false,
+  "team": "",
+  "evidence": "PB granted Editorial permissions after Netflix FTE approval; no outside escalation; read 2026-11-30"
+ },
+ "1794494986.427059": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1220490486380986": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1794504852.880659": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1220497372657872": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1794514284.530309": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1220502311005228": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1794530603.066129": {
+  "external": true,
+  "team": "Sprinklr Support",
+  "evidence": "Hoku (PB): \"we got confirmation from Sprinklr that the Pinterest and Linkedin metrics include both organic and boosted data\"; read 2026-11-30"
+ },
+ "1220508396917928": {
+  "external": true,
+  "team": "Sprinklr Support",
+  "evidence": "Hoku (PB): \"we got confirmation from Sprinklr that the Pinterest and Linkedin metrics include both organic and boosted data\"; read 2026-11-30"
+ },
+ "1794616975.179469": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) changed persona/permissions after Netflix approval; explained timestamps; read 2026-11-30"
+ },
+ "1220539993397914": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) changed persona/permissions after Netflix approval; explained timestamps; read 2026-11-30"
+ },
+ "1794838278.790099": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) processed Monks users after Netflix approval; read 2026-11-30"
+ },
+ "1220589055796223": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) processed Monks users after Netflix approval; read 2026-11-30"
+ },
+ "1794846865.279549": {
+  "external": true,
+  "team": "Sprinklr Product/Engineering",
+  "evidence": "Francis (PB) checked with Sprinklr and cc'd Joel Kretzinger; Joel reached out to X Product Manager; read 2026-11-30"
+ },
+ "1220589106122234": {
+  "external": true,
+  "team": "Sprinklr Product/Engineering",
+  "evidence": "Francis (PB) checked with Sprinklr and cc'd Joel Kretzinger; Joel reached out to X Product Manager; read 2026-11-30"
+ },
+ "1794865888.921479": {
+  "external": false,
+  "team": "",
+  "evidence": "Patrick (PB) edited widget (Campaign Objective field); \"can raise to product team\" only conditional, not done; read 2026-11-30"
+ },
+ "1220597336882452": {
+  "external": false,
+  "team": "",
+  "evidence": "Patrick (PB) edited widget (Campaign Objective field); \"can raise to product team\" only conditional, not done; read 2026-11-30"
+ },
+ "1794942993.716169": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1220635563413613": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) reactivated account directly; read 2026-11-30"
+ },
+ "1795010416.731319": {
+  "external": false,
+  "team": "",
+  "evidence": "Marshall (PB) added requester to ticket by email, said will ask; no outside escalation yet (C021NN910N4); read 2026-11-30"
+ },
+ "1220676639733688": {
+  "external": false,
+  "team": "",
+  "evidence": "Marshall (PB) added requester to ticket by email, said will ask; no outside escalation yet (C021NN910N4); read 2026-11-30"
+ },
+ "1795024981.283629": {
+  "external": false,
+  "team": "",
+  "evidence": "Marshall (PB) re-added Netflix LinkedIn account (365-day auto-deactivation); no escalation; read 2026-11-30"
+ },
+ "1220685986339234": {
+  "external": false,
+  "team": "",
+  "evidence": "Marshall (PB) re-added Netflix LinkedIn account (365-day auto-deactivation); no escalation; read 2026-11-30"
+ },
+ "1795081147.358819": {
+  "external": false,
+  "team": "",
+  "evidence": "PB granted Editorial permissions after Netflix FTE approval; no outside escalation; read 2026-11-30"
+ },
+ "1220706435409199": {
+  "external": false,
+  "team": "",
+  "evidence": "PB granted Editorial permissions after Netflix FTE approval; no outside escalation; read 2026-11-30"
+ },
+ "1795108398.738009": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) added Farmers Insurance to Brand Partner field; read 2026-11-30"
+ },
+ "1220721538696243": {
+  "external": false,
+  "team": "",
+  "evidence": "Francis (PB) added Farmers Insurance to Brand Partner field; read 2026-11-30"
+ },
+ "1795212119.454219": {
+  "external": true,
+  "team": "Sprinklr Product/Engineering",
+  "evidence": "Hoku (PB) redirected to cs-tech-support and cc'd Joel Kretzinger (Sprinklr); borderline cc, counted as looping in per rule; read 2026-11-30"
+ },
+ "1220761547330183": {
+  "external": true,
+  "team": "Sprinklr Product/Engineering",
+  "evidence": "Hoku (PB) redirected to cs-tech-support and cc'd Joel Kretzinger (Sprinklr); borderline cc, counted as looping in per rule; read 2026-11-30"
+ },
+ "1795475378.496619": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) reactivated locked account; read 2026-11-30"
+ },
+ "1220837153056588": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) reactivated locked account; read 2026-11-30"
+ },
+ "1795526255.324069": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) reviewing with Rebecka; no outside escalation yet; read 2026-11-30"
+ },
+ "1220869768024253": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) reviewing with Rebecka; no outside escalation yet; read 2026-11-30"
+ },
+ "1795547423.981929": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) reactivated account; read 2026-11-30"
+ },
+ "1220882845013428": {
+  "external": false,
+  "team": "",
+  "evidence": "Beatriz (PB) reactivated account; read 2026-11-30"
+ },
+ "1795773534.820949": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) explained trended vs lifetime date-range discrepancy; read 2026-11-30"
+ },
+ "1220955804674717": {
+  "external": false,
+  "team": "",
+  "evidence": "Varsha (PB) explained trended vs lifetime date-range discrepancy; read 2026-11-30"
+ },
+ "1795823901.012439": {
+  "external": false,
+  "team": "",
+  "evidence": "Hoku (PB) asked for screenshot; requester found wrong tweet link in Socialite himself; read 2026-11-30"
+ },
+ "1220970326248335": {
+  "external": false,
+  "team": "",
+  "evidence": "Hoku (PB) asked for screenshot; requester found wrong tweet link in Socialite himself; read 2026-11-30"
  }
 }
