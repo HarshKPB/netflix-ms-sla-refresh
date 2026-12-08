@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07",
-  "generated_at": "2026-12-07 02:39",
+  "generated": "2026-12-08",
+  "generated_at": "2026-12-08 02:50",
   "source": "Gmail: care@prod.sprinklrsupport.com",
   "rows": [
     {
@@ -23,8 +23,8 @@
       "evidence": "Re: Netflix - New user welcome email directing users to v3 UI error Hi Marshall, Greetings! I believe this ticket was created to check for incorrect redirection",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 228,
-      "days_idle": 164,
+      "days_open": 229,
+      "days_idle": 165,
       "conversation_id": ""
     },
     {
@@ -47,8 +47,8 @@
       "evidence": "Re: Netflix [50754] – Issue: Not able to find \"Platform Emails\" after enabling the Feature Thank you, Marshall. BR, Sateesh M Marshall Mitchell marshall@premium",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 210,
-      "days_idle": 207,
+      "days_open": 211,
+      "days_idle": 208,
       "conversation_id": ""
     },
     {
@@ -71,8 +71,8 @@
       "evidence": "Sprinklr Support Satisfaction Survey Dear Harsh Khandelwal, We are sending you this survey because you’ve recently engaged with Sprinklr Support Recurring TikTo",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 208,
-      "days_idle": 206,
+      "days_open": 209,
+      "days_idle": 207,
       "conversation_id": ""
     },
     {
@@ -95,8 +95,8 @@
       "evidence": "Re: Netflix [50754] – Request: Please change \"email ID\" in 90 day deactivation email Hi Marshall, Thank you for contacting Sprinklr Global Technical Support. Co",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 207,
-      "days_idle": 186,
+      "days_open": 208,
+      "days_idle": 187,
       "conversation_id": ""
     },
     {
@@ -119,8 +119,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 203,
-      "days_idle": 195,
+      "days_open": 204,
+      "days_idle": 196,
       "conversation_id": ""
     },
     {
@@ -143,8 +143,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 200,
-      "days_idle": 188,
+      "days_open": 201,
+      "days_idle": 189,
       "conversation_id": ""
     },
     {
@@ -157,19 +157,19 @@
       "priority": "Normal",
       "status": "Resolved",
       "initial_sla_hours": 142.2,
-      "resolution_sla_hours": 1872.5,
-      "owner": "francis",
+      "resolution_sla_hours": null,
+      "owner": "hoku",
       "agent": "Ishani Chatterjee",
       "opened": "2026-05-24",
-      "last_update": "2026-12-02",
-      "n_msgs": 13,
+      "last_update": "2026-12-07",
+      "n_msgs": 14,
       "portal_link": "https://community.sprinklr.com/support/requests/4028992",
       "gmail_link": "https://mail.google.com/mail/?authuser=harsh@premium-blend.com#all/thread-f:1876424641057719785",
-      "evidence": "Great, thank you. Joel ________________________________ From: Sprinklr Support <care@prod.sprinklrsupport.com> Sent: Wednesday, December 2, 2026 11:06 AM To: Jo",
+      "evidence": "Hi support, Do we have an update on the timing for the backfill of the post type meta data? thank you,",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 197,
-      "days_idle": 5
+      "days_open": 198,
+      "days_idle": 1
     },
     {
       "case_id": "4040456",
@@ -191,8 +191,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 188,
-      "days_idle": 137,
+      "days_open": 189,
+      "days_idle": 138,
       "conversation_id": ""
     },
     {
@@ -215,8 +215,8 @@
       "evidence": "Thank you, Durgesh. *Upcoming OOO → June 19, July 3-9*",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 186,
-      "days_idle": 185,
+      "days_open": 187,
+      "days_idle": 186,
       "conversation_id": ""
     },
     {
@@ -239,8 +239,8 @@
       "evidence": "Re: Netflix - Backup Account Authentication Token Export Hi Hoku, Thanks for the confirmation. You’ll be receiving a CSAT survey shortly after receiving this me",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 185,
-      "days_idle": 182,
+      "days_open": 186,
+      "days_idle": 183,
       "conversation_id": ""
     },
     {
@@ -263,8 +263,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 184,
-      "days_idle": 181,
+      "days_open": 185,
+      "days_idle": 182,
       "conversation_id": ""
     },
     {
@@ -287,8 +287,8 @@
       "evidence": "Re: Netflix - Exposing Email Address in Sprinklr Tasks Hi Francis, Thank you very much for your patience! We would like to inform you that at this time, we do n",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 182,
-      "days_idle": 180,
+      "days_open": 183,
+      "days_idle": 181,
       "conversation_id": ""
     },
     {
@@ -311,8 +311,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 180,
-      "days_idle": 137,
+      "days_open": 181,
+      "days_idle": 138,
       "conversation_id": ""
     },
     {
@@ -335,8 +335,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 172,
-      "days_idle": 167,
+      "days_open": 173,
+      "days_idle": 168,
       "conversation_id": ""
     },
     {
@@ -359,8 +359,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 166,
-      "days_idle": 153,
+      "days_open": 167,
+      "days_idle": 154,
       "conversation_id": ""
     },
     {
@@ -383,8 +383,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 154,
-      "days_idle": 147,
+      "days_open": 155,
+      "days_idle": 148,
       "conversation_id": ""
     },
     {
@@ -407,8 +407,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 153,
-      "days_idle": 151,
+      "days_open": 154,
+      "days_idle": 152,
       "conversation_id": ""
     },
     {
@@ -431,8 +431,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 153,
-      "days_idle": 144,
+      "days_open": 154,
+      "days_idle": 145,
       "conversation_id": ""
     },
     {
@@ -455,8 +455,8 @@
       "evidence": "Re: [Urgent] Netflix - X Impressions Not Pulling Hi Francis, Thanks for the update. This was just an intermittent issue where the data was present in the API, a",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 147,
-      "days_idle": 145,
+      "days_open": 148,
+      "days_idle": 146,
       "conversation_id": ""
     },
     {
@@ -479,8 +479,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 142,
-      "days_idle": 131,
+      "days_open": 143,
+      "days_idle": 132,
       "conversation_id": ""
     },
     {
@@ -503,8 +503,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 140,
-      "days_idle": 101,
+      "days_open": 141,
+      "days_idle": 102,
       "conversation_id": ""
     },
     {
@@ -527,8 +527,8 @@
       "evidence": "Re: Netflix: Posts Showing Different Spend Data by Timzezone Hi Francis, Thanks for the confirmation. We are marking case closed. Best regards Rekha Kumari Prod",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 132,
-      "days_idle": 103,
+      "days_open": 133,
+      "days_idle": 104,
       "conversation_id": ""
     },
     {
@@ -551,8 +551,8 @@
       "evidence": "Re: Netflix - Feature Check Sure, you are welcome Varsha! V Varsha Anjanappa varsha-a@premium-blend.com",
       "needs_review": true,
       "source": "Auto",
-      "days_open": 132,
-      "days_idle": 132,
+      "days_open": 133,
+      "days_idle": 133,
       "conversation_id": ""
     },
     {
@@ -575,8 +575,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 131,
-      "days_idle": 130,
+      "days_open": 132,
+      "days_idle": 131,
       "conversation_id": ""
     },
     {
@@ -599,8 +599,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 130,
-      "days_idle": 129,
+      "days_open": 131,
+      "days_idle": 130,
       "conversation_id": ""
     },
     {
@@ -623,8 +623,8 @@
       "evidence": "Re: [Urgent] Netflix | Error Message Shown In Widgets Thank you for the confirmation, Beatriz. We are closing this ticket. Please feel free to reach out to us f",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 129,
-      "days_idle": 129,
+      "days_open": 130,
+      "days_idle": 130,
       "conversation_id": ""
     },
     {
@@ -647,8 +647,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 126,
-      "days_idle": 111,
+      "days_open": 127,
+      "days_idle": 112,
       "conversation_id": ""
     },
     {
@@ -671,8 +671,8 @@
       "evidence": "👍 Patrick Bamba reacted via Gmail <",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 126,
-      "days_idle": 103,
+      "days_open": 127,
+      "days_idle": 104,
       "conversation_id": ""
     },
     {
@@ -695,8 +695,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 126,
-      "days_idle": 123,
+      "days_open": 127,
+      "days_idle": 124,
       "conversation_id": ""
     },
     {
@@ -719,8 +719,8 @@
       "evidence": "Re: Netflix - Campaign go-live notification Hi Hoku, Glad to hear that the event went smoothly. We are closing this case. Please feel free to reach out to us fo",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 125,
-      "days_idle": 119,
+      "days_open": 126,
+      "days_idle": 120,
       "conversation_id": ""
     },
     {
@@ -743,8 +743,8 @@
       "evidence": "Re: Netflix: Export Missing Data Hi Francis, Thank you for the confirmation, We will proceed with the closure of this ticket. Best regards Venu Prasad Product S",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 123,
-      "days_idle": 103,
+      "days_open": 124,
+      "days_idle": 104,
       "conversation_id": ""
     },
     {
@@ -767,8 +767,8 @@
       "evidence": "Re: Netflix - Ad Comments Not Captured by Inbound Analytics Widgets Hi Hoku, With this, we’ll proceed to mark the case as solved. Should you have any further qu",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 122,
-      "days_idle": 109,
+      "days_open": 123,
+      "days_idle": 110,
       "conversation_id": ""
     },
     {
@@ -791,8 +791,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 117,
-      "days_idle": 104,
+      "days_open": 118,
+      "days_idle": 105,
       "conversation_id": ""
     },
     {
@@ -815,8 +815,8 @@
       "evidence": "Re: Netflix | Grapevine Performance Marketing Creative Report Dashboard Error Message Hi Beatriz, Thank you for your patience while we investigated this issue. ",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 110,
-      "days_idle": 105,
+      "days_open": 111,
+      "days_idle": 106,
       "conversation_id": ""
     },
     {
@@ -839,8 +839,8 @@
       "evidence": "Amazing thank you! I'll let you know if I have any issues or need additional permissions. Thanks, Elisa",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 105,
-      "days_idle": 103,
+      "days_open": 106,
+      "days_idle": 104,
       "conversation_id": ""
     },
     {
@@ -853,19 +853,19 @@
       "priority": "Normal",
       "status": "Awaiting Sprinklr",
       "initial_sla_hours": 179.4,
-      "resolution_sla_hours": 2441.6,
+      "resolution_sla_hours": null,
       "owner": "patrick",
       "agent": "Venu Prasad",
       "opened": "2026-08-25",
-      "last_update": "2026-12-04",
-      "n_msgs": 45,
+      "last_update": "2026-12-07",
+      "n_msgs": 47,
       "portal_link": "https://community.sprinklr.com/support/requests/4073494",
       "gmail_link": "https://mail.google.com/mail/?authuser=harsh@premium-blend.com#all/thread-f:1874454878048849043",
-      "evidence": "Re: NFLX | Meta Campaign Spend Discrepancy Hi Hoku, Thank you for your patience, Yes, as per Meta, the issue had been fixed on their end, and we also queried th",
+      "evidence": "> Re: NFLX | Meta Campaign Spend Discrepancy",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 104,
-      "days_idle": 3
+      "days_open": 105,
+      "days_idle": 1
     },
     {
       "case_id": "4073719",
@@ -888,8 +888,8 @@
       "evidence": "Thank you. Adding @Siddhartha Malani<mailto:siddhartha.malani@sprinklr.com> to help with clarification on this. We can connect internally on Teams. Joel _______",
       "needs_review": false,
       "source": "Override",
-      "days_open": 104,
-      "days_idle": 20
+      "days_open": 105,
+      "days_idle": 21
     },
     {
       "case_id": "4029520",
@@ -912,8 +912,8 @@
       "evidence": "Re: Netflix: Threads - Inconsisitent Engagement Data Hi Varsha, Our Product team is continuing to follow-up with Channel/Meta, and will share an update as soon ",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 104,
-      "days_idle": 24
+      "days_open": 105,
+      "days_idle": 25
     },
     {
       "case_id": "4073958",
@@ -935,8 +935,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 104,
-      "days_idle": 75,
+      "days_open": 105,
+      "days_idle": 76,
       "conversation_id": ""
     },
     {
@@ -959,8 +959,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 103,
-      "days_idle": 98,
+      "days_open": 104,
+      "days_idle": 99,
       "conversation_id": ""
     },
     {
@@ -983,8 +983,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 102,
-      "days_idle": 96,
+      "days_open": 103,
+      "days_idle": 97,
       "conversation_id": ""
     },
     {
@@ -1007,8 +1007,8 @@
       "evidence": "Re: [Urgent] Netflix | X/Twitter 4K Video Publishing Failing Hi Beatriz, Thank you for the confirmation! Do contact Sprinklr Support for any further queries, We",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 102,
-      "days_idle": 98,
+      "days_open": 103,
+      "days_idle": 99,
       "conversation_id": ""
     },
     {
@@ -1031,8 +1031,8 @@
       "evidence": "Re: Netflix - Reporting tagging issue Hi Varsha, Greetings! I’m not seeing the custom field tagged in the post properties as well. Could you please share how th",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 101,
-      "days_idle": 99,
+      "days_open": 102,
+      "days_idle": 100,
       "conversation_id": ""
     },
     {
@@ -1055,8 +1055,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 87,
-      "days_idle": 77,
+      "days_open": 88,
+      "days_idle": 78,
       "conversation_id": ""
     },
     {
@@ -1079,8 +1079,8 @@
       "evidence": "Re: Urgent: Netflix - Scheduled Post Failure Dear Customer, Thank you for your response. We'll go forward and mark this thread as closed, Feel free to reach out",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 87,
-      "days_idle": 83,
+      "days_open": 88,
+      "days_idle": 84,
       "conversation_id": ""
     },
     {
@@ -1103,8 +1103,8 @@
       "evidence": "Re: [High Priority] Netflix - Data Fetch Issue Hi Hoku, We are closing this case now. Please feel free to reopen the case if you have any additional questions. ",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 84,
-      "days_idle": 76,
+      "days_open": 85,
+      "days_idle": 77,
       "conversation_id": ""
     },
     {
@@ -1127,8 +1127,8 @@
       "evidence": "Re: Netflix - TikTok Reach & Frequency Validation Hi Patrick, Thank you for following up. Engineering has confirmed that the data correction for the affected Ti",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 81,
-      "days_idle": 61,
+      "days_open": 82,
+      "days_idle": 62,
       "conversation_id": ""
     },
     {
@@ -1151,8 +1151,8 @@
       "evidence": "Re: Netflix [50754] – Question/Issue: Activity Trail has Moderation User \"Sent\" Twice Hi Marshall, Thank you for the confirmation! Do contact Sprinklr Support f",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 81,
-      "days_idle": 80,
+      "days_open": 82,
+      "days_idle": 81,
       "conversation_id": ""
     },
     {
@@ -1175,8 +1175,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 74,
-      "days_idle": 73,
+      "days_open": 75,
+      "days_idle": 74,
       "conversation_id": ""
     },
     {
@@ -1193,15 +1193,39 @@
       "owner": "hoku",
       "agent": "Ishani Chatterjee",
       "opened": "2026-10-01",
-      "last_update": "2026-12-05",
-      "n_msgs": 18,
+      "last_update": "2026-12-07",
+      "n_msgs": 19,
       "portal_link": "https://community.sprinklr.com/support/requests/4075421",
       "gmail_link": "https://mail.google.com/mail/?authuser=harsh@premium-blend.com#all/thread-f:1882222601462750614",
-      "evidence": "Re: Netflix - Comments not captured by inbound analytics widgets Hi Joel, To clarify the timeline and expectations: Sprinklr's fix is complete.PAID-70490): Our ",
+      "evidence": "Hi Ishani, Thank you for the additional details. Can you clarify as to whether the API fix is also expected to impact inbound widgets in anyway? I ask because t",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 67,
-      "days_idle": 2
+      "days_open": 68,
+      "days_idle": 1
+    },
+    {
+      "case_id": "4071815",
+      "conversation_id": "6a8644aaa6ddfd0a8072ca7b",
+      "title": "Cumulative Post Spent Issue for X campaign",
+      "topic": "X/Twitter",
+      "request_type": "Issue",
+      "region": "Global/Unknown",
+      "priority": "Normal",
+      "status": "Awaiting Sprinklr",
+      "initial_sla_hours": 0.0,
+      "resolution_sla_hours": 699.1,
+      "owner": "marshall",
+      "agent": "Himanshu Kumar",
+      "opened": "2026-10-05",
+      "last_update": "2026-12-04",
+      "n_msgs": 7,
+      "portal_link": "https://community.sprinklr.com/support/requests/4071815",
+      "gmail_link": "https://mail.google.com/mail/?authuser=harsh@premium-blend.com#all/thread-f:1881023860224355523",
+      "evidence": "Thank you. I am now monitoring the ticket. Joel ________________________________ From: Sprinklr Support <care@prod.sprinklrsupport.com> Sent: Thursday, December",
+      "needs_review": false,
+      "source": "Auto",
+      "days_open": 64,
+      "days_idle": 4
     },
     {
       "case_id": "4084857",
@@ -1224,8 +1248,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 62,
-      "days_idle": 18
+      "days_open": 63,
+      "days_idle": 19
     },
     {
       "case_id": "4090601",
@@ -1247,8 +1271,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 62,
-      "days_idle": 61,
+      "days_open": 63,
+      "days_idle": 62,
       "conversation_id": ""
     },
     {
@@ -1272,8 +1296,8 @@
       "evidence": "Thanks, Arjo – Looking good on my end. Marshall *OOO: Oct. 12, Nov. 2 – 6 🌴 *",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 61,
-      "days_idle": 59
+      "days_open": 62,
+      "days_idle": 60
     },
     {
       "case_id": "4091322",
@@ -1296,8 +1320,32 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 59,
-      "days_idle": 55
+      "days_open": 60,
+      "days_idle": 56
+    },
+    {
+      "case_id": "4088971",
+      "conversation_id": "6abeb4292a1c050bdbb3dfcc",
+      "title": "Netflix [50754] – Issue: Title/Campaign Custom Entity Field does not appear in Excel/CSV table Exports",
+      "topic": "Paid/Spend",
+      "request_type": "Issue",
+      "region": "Global/Unknown",
+      "priority": "Normal",
+      "status": "Resolved",
+      "initial_sla_hours": 0.0,
+      "resolution_sla_hours": 698.6,
+      "owner": "marshall",
+      "agent": "Mami Yamashita",
+      "opened": "2026-10-13",
+      "last_update": "2026-12-04",
+      "n_msgs": 6,
+      "portal_link": "https://community.sprinklr.com/support/requests/4088971",
+      "gmail_link": "https://mail.google.com/mail/?authuser=harsh@premium-blend.com#all/thread-f:1881025482823686987",
+      "evidence": "Thank you. Joel ________________________________ From: Sprinklr Support <care@prod.sprinklrsupport.com> Sent: Thursday, December 3, 2026 6:44 PM To: Marshall Mi",
+      "needs_review": false,
+      "source": "Auto",
+      "days_open": 56,
+      "days_idle": 4
     },
     {
       "case_id": "4089274",
@@ -1320,8 +1368,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 55,
-      "days_idle": 53
+      "days_open": 56,
+      "days_idle": 54
     },
     {
       "case_id": "4094304",
@@ -1344,8 +1392,8 @@
       "evidence": "Re: Access to Sprinklr Glad to know the issue has been resolved. A Andrea Centeno andreacenteno@netflix.com",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 55,
-      "days_idle": 55
+      "days_open": 56,
+      "days_idle": 56
     },
     {
       "case_id": "4093954",
@@ -1355,21 +1403,21 @@
       "request_type": "Other",
       "region": "APAC",
       "priority": "Normal",
-      "status": "Resolved",
+      "status": "Awaiting Sprinklr",
       "initial_sla_hours": 0.0,
-      "resolution_sla_hours": 1212.4,
+      "resolution_sla_hours": null,
       "owner": "varsha-a",
-      "agent": "Gopal Kumar",
+      "agent": "Sateesh Kota",
       "opened": "2026-10-14",
-      "last_update": "2026-12-04",
-      "n_msgs": 25,
+      "last_update": "2026-12-07",
+      "n_msgs": 27,
       "portal_link": "https://community.sprinklr.com/support/requests/4093954",
       "gmail_link": "https://mail.google.com/mail/?authuser=harsh@premium-blend.com#all/thread-f:1879086162106204754",
-      "evidence": "Thank you. I will connect with the Partner team on this and see if we can get some assistance. Joel ________________________________ From: Sprinklr Support <car",
-      "needs_review": false,
+      "evidence": "Re: Re: Netflix - TikTok Thailand Account - Data Inconsistency Hi Varsha, We're continuing to follow-up with Channel team for an update. We also requested our P",
+      "needs_review": true,
       "source": "Auto",
-      "days_open": 54,
-      "days_idle": 3
+      "days_open": 55,
+      "days_idle": 1
     },
     {
       "case_id": "4095395",
@@ -1392,8 +1440,8 @@
       "evidence": "Re: NFLX | Thumbnail Issues Hi Marshall, Yes, that's correct. We will keep this ticket open and continue to share updates as progress is made. Once the fix is d",
       "needs_review": true,
       "source": "Auto",
-      "days_open": 53,
-      "days_idle": 3
+      "days_open": 54,
+      "days_idle": 4
     },
     {
       "case_id": "4094141",
@@ -1416,8 +1464,8 @@
       "evidence": "Sprinklr Support Satisfaction Survey Dear Harsh Khandelwal, Thank you again for being a Sprinklr customer. As a follow up to the survey sent 2 days ago, we’d ap",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 51,
-      "days_idle": 51
+      "days_open": 52,
+      "days_idle": 52
     },
     {
       "case_id": "4097330",
@@ -1440,8 +1488,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 42,
-      "days_idle": 39
+      "days_open": 43,
+      "days_idle": 40
     },
     {
       "case_id": "4097749",
@@ -1464,8 +1512,8 @@
       "evidence": "Hello, Can close this request. Thank you :)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 41,
-      "days_idle": 39
+      "days_open": 42,
+      "days_idle": 40
     },
     {
       "case_id": "4099951",
@@ -1488,8 +1536,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 40,
-      "days_idle": 39
+      "days_open": 41,
+      "days_idle": 40
     },
     {
       "case_id": "4086852",
@@ -1512,8 +1560,8 @@
       "evidence": "Re: Netflix - Publishing Verification on Feeds Hi Marshall, Thank you for the confirmation! Do contact Sprinklr Support for any further queries. We are setting ",
       "needs_review": false,
       "source": "Override",
-      "days_open": 38,
-      "days_idle": 33
+      "days_open": 39,
+      "days_idle": 34
     },
     {
       "case_id": "4100240",
@@ -1536,128 +1584,80 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 35,
-      "days_idle": 34
-    },
-    {
-      "case_id": "4088971",
-      "conversation_id": "",
-      "title": "Netflix [50754] – Issue: Title/Campaign Custom Entity Field does not appear in Excel/CSV table Exports",
-      "topic": "Paid/Spend",
-      "request_type": "Issue",
-      "region": "Global/Unknown",
-      "priority": "Normal",
-      "status": "Resolved",
-      "initial_sla_hours": 0.0,
-      "resolution_sla_hours": 698.6,
-      "owner": "marshall",
-      "agent": "",
-      "opened": "2026-11-05",
-      "last_update": "2026-12-04",
-      "n_msgs": 6,
-      "portal_link": "https://community.sprinklr.com/support/requests/4088971",
-      "gmail_link": "https://mail.google.com/mail/?authuser=harsh@premium-blend.com#all/thread-f:1881025482823686987",
-      "evidence": "Thank you. Joel",
-      "needs_review": false,
-      "source": "Auto",
-      "days_open": 32,
-      "days_idle": 3
+      "days_open": 36,
+      "days_idle": 35
     },
     {
       "case_id": "4103295",
-      "conversation_id": "",
+      "conversation_id": "6aecbc679961c092a2f61db0",
       "title": "Supported Channels Showing 0 Clicks",
       "topic": "General",
       "request_type": "Issue",
       "region": "Global/Unknown",
       "priority": "Normal",
-      "status": "Awaiting Sprinklr",
-      "initial_sla_hours": 0.5,
+      "status": "Awaiting us",
+      "initial_sla_hours": 84.7,
       "resolution_sla_hours": null,
       "owner": "francis",
-      "agent": "",
+      "agent": "Aniket Kumar",
       "opened": "2026-11-05",
       "last_update": "2026-12-04",
-      "n_msgs": 9,
+      "n_msgs": 8,
       "portal_link": "https://community.sprinklr.com/support/requests/4103295",
-      "gmail_link": "https://mail.google.com/mail/?authuser=harsh@premium-blend.com#all/thread-f:1882030335842040854",
+      "gmail_link": "https://mail.google.com/mail/?authuser=harsh@premium-blend.com#all/thread-f:1881040126297709196",
       "evidence": "Re: Netflix: Supported Channels Showing 0 Clicks Hi Francis, Thank you for contacting Sprinklr Global Technical Support. Consider this a confirmation we’ve rece",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 32,
-      "days_idle": 3
-    },
-    {
-      "case_id": "4071815",
-      "conversation_id": "",
-      "title": "Cumulative Post Spent Issue for X campaign",
-      "topic": "X/Twitter",
-      "request_type": "Issue",
-      "region": "Global/Unknown",
-      "priority": "Normal",
-      "status": "Awaiting Sprinklr",
-      "initial_sla_hours": 0.0,
-      "resolution_sla_hours": 699.1,
-      "owner": "marshall",
-      "agent": "",
-      "opened": "2026-11-05",
-      "last_update": "2026-12-04",
-      "n_msgs": 7,
-      "portal_link": "https://community.sprinklr.com/support/requests/4071815",
-      "gmail_link": "https://mail.google.com/mail/?authuser=harsh@premium-blend.com#all/thread-f:1881023860224355523",
-      "evidence": "Thank you. I am now monitoring the ticket. Joel",
-      "needs_review": false,
-      "source": "Auto",
-      "days_open": 32,
-      "days_idle": 3
+      "days_open": 33,
+      "days_idle": 4
     },
     {
       "case_id": "4106465",
-      "conversation_id": "",
+      "conversation_id": "6afb529b4935655ae462fde1",
       "title": "Netflix [50754] | Issue: Platform Reporting Configuration missing for: _c_owned_post_creator_team",
       "topic": "Reporting",
       "request_type": "Issue",
       "region": "Global/Unknown",
       "priority": "Normal",
-      "status": "Awaiting Sprinklr",
-      "initial_sla_hours": 0.0,
-      "resolution_sla_hours": null,
+      "status": "Resolved",
+      "initial_sla_hours": 42.6,
+      "resolution_sla_hours": 69.2,
       "owner": "marshall",
-      "agent": "",
+      "agent": "Gopal Kumar",
       "opened": "2026-11-16",
       "last_update": "2026-11-19",
       "n_msgs": 7,
       "portal_link": "https://community.sprinklr.com/support/requests/4106465",
       "gmail_link": "https://mail.google.com/mail/?authuser=harsh@premium-blend.com#all/thread-f:1882294072284590533",
-      "evidence": "Hi Marshall, Thanks for the confirmation! Best regards Gopal Kumar. Ticket resolved/closed.",
+      "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 21,
-      "days_idle": 18
+      "days_open": 22,
+      "days_idle": 19
     },
     {
       "case_id": "4106456",
-      "conversation_id": "",
+      "conversation_id": "6afb4c4c4935655ae4584a70",
       "title": "Netflix [50754] – Issue: JSSDK Unknown Host domain",
       "topic": "General",
       "request_type": "Issue",
       "region": "Global/Unknown",
       "priority": "Normal",
       "status": "Awaiting Sprinklr",
-      "initial_sla_hours": 0.0,
+      "initial_sla_hours": 81.1,
       "resolution_sla_hours": null,
       "owner": "marshall",
-      "agent": "",
+      "agent": "Radhika Agrawal",
       "opened": "2026-11-16",
       "last_update": "2026-11-20",
       "n_msgs": 8,
       "portal_link": "https://community.sprinklr.com/support/requests/4106456",
       "gmail_link": "https://mail.google.com/mail/?authuser=harsh@premium-blend.com#all/thread-f:1882256764480620469",
-      "evidence": "Hi Marshall, Thank you for confirmation. Have a great week ahead. Best regards Radhika Agrawal. Ticket resolved/closed. Also includes a satisfaction survey mess",
+      "evidence": "Re: Netflix [50754] – Issue: JSSDK Unknown Host domain Hi Marshall, Thank you for confirmation. Have a great week ahead. Best regards Radhika Agrawal Lead Techn",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 21,
-      "days_idle": 17
+      "days_open": 22,
+      "days_idle": 18
     },
     {
       "case_id": "4105317",
@@ -1680,32 +1680,32 @@
       "evidence": "Ticket Number 4105317. Netflix - Publishing Clarification. Automated follow-up: waiting to hear back from you, offer of scheduling a call. Prior message: Hi Kay",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 21,
-      "days_idle": 21
+      "days_open": 22,
+      "days_idle": 22
     },
     {
       "case_id": "4107431",
-      "conversation_id": "",
+      "conversation_id": "6afdc7ef3e87ae9deac1b7ee",
       "title": "Netflix [50754] | Question: Organic v. Combined Metrics for Pinterest, LinkedIn, and Snapchat",
       "topic": "LinkedIn",
       "request_type": "Question",
       "region": "Global/Unknown",
       "priority": "Normal",
-      "status": "Awaiting Sprinklr",
-      "initial_sla_hours": 1.5,
-      "resolution_sla_hours": null,
+      "status": "Resolved",
+      "initial_sla_hours": null,
+      "resolution_sla_hours": 53.3,
       "owner": "marshall",
-      "agent": "",
-      "opened": "2026-11-19",
+      "agent": "Shreya Potnuru",
+      "opened": "2026-11-18",
       "last_update": "2026-11-20",
       "n_msgs": 7,
       "portal_link": "https://community.sprinklr.com/support/requests/4107431",
       "gmail_link": "https://mail.google.com/mail/?authuser=harsh@premium-blend.com#all/thread-f:1882412840022214274",
-      "evidence": "Ticket Number 4107431. Netflix [50754] | Question: Organic v. Combined Metrics for Pinterest, LinkedIn, and Snapchat. Automated follow-up: waiting to hear back ",
+      "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 18,
-      "days_idle": 17
+      "days_open": 20,
+      "days_idle": 18
     },
     {
       "case_id": "4110006",
@@ -1715,25 +1715,25 @@
       "request_type": "Other",
       "region": "Global/Unknown",
       "priority": "Normal",
-      "status": "Awaiting Sprinklr",
+      "status": "Resolved",
       "initial_sla_hours": 6.3,
-      "resolution_sla_hours": null,
+      "resolution_sla_hours": 288.1,
       "owner": "francis",
       "agent": "Senapathi Nallamuthu",
       "opened": "2026-11-25",
-      "last_update": "2026-12-04",
-      "n_msgs": 25,
+      "last_update": "2026-12-07",
+      "n_msgs": 26,
       "portal_link": "https://community.sprinklr.com/support/requests/4110006",
       "gmail_link": "https://mail.google.com/mail/?authuser=harsh@premium-blend.com#all/thread-f:1882847752664884047",
-      "evidence": "Re: Netflix: Bulk Publishing and Scheduling Limitations Hi Joel, We kindly request you to open a new enhancement request on your end. Regards, Senapathi N J Joe",
+      "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 12,
-      "days_idle": 3
+      "days_open": 13,
+      "days_idle": 1
     },
     {
       "case_id": "4110316",
-      "conversation_id": "",
+      "conversation_id": "6b081083dfba00648067d162",
       "title": "Netflix User - UI Reporting Favorite Icon - Navigation Assistance",
       "topic": "Reporting",
       "request_type": "Other",
@@ -1744,7 +1744,7 @@
       "resolution_sla_hours": 0.0,
       "owner": "varsha-a",
       "agent": "",
-      "opened": "2026-11-27",
+      "opened": "2026-11-26",
       "last_update": "2026-11-27",
       "n_msgs": 1,
       "portal_link": "https://community.sprinklr.com/support/requests/4110316",
@@ -1752,8 +1752,8 @@
       "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 10,
-      "days_idle": 10
+      "days_open": 12,
+      "days_idle": 11
     },
     {
       "case_id": "4112510",
@@ -1763,45 +1763,45 @@
       "request_type": "Issue",
       "region": "Global/Unknown",
       "priority": "Urgent",
-      "status": "Awaiting Sprinklr",
+      "status": "Resolved",
       "initial_sla_hours": 6.9,
-      "resolution_sla_hours": null,
+      "resolution_sla_hours": 102.0,
       "owner": "marshall",
       "agent": "Tejas Bansal",
       "opened": "2026-12-02",
-      "last_update": "2026-12-04",
-      "n_msgs": 12,
+      "last_update": "2026-12-07",
+      "n_msgs": 13,
       "portal_link": "https://community.sprinklr.com/support/requests/4112510",
       "gmail_link": "https://mail.google.com/mail/?authuser=harsh@premium-blend.com#all/thread-f:1883499061141119056",
-      "evidence": "Re: [URGENT] Netflix [50754] | Issue: Ability to Import \"Posts\" via Assets from the Configurator? Hi Marshall, According to the current Sprinklr Configuration, ",
-      "needs_review": true,
+      "evidence": "auto follow-up nudge (Sprinklr auto-closing the case)",
+      "needs_review": false,
       "source": "Auto",
-      "days_open": 5,
-      "days_idle": 3
+      "days_open": 6,
+      "days_idle": 1
     },
     {
       "case_id": "4113036",
-      "conversation_id": "",
+      "conversation_id": "6b11e5b36a93de82b2b61852",
       "title": "Unexpected Timeline Visibility Setting",
       "topic": "General",
       "request_type": "Other",
       "region": "Global/Unknown",
       "priority": "Normal",
-      "status": "Awaiting us",
-      "initial_sla_hours": 0.2,
+      "status": "Awaiting Sprinklr",
+      "initial_sla_hours": 25.7,
       "resolution_sla_hours": null,
       "owner": "francis",
-      "agent": "",
+      "agent": "sudhanshu sinha",
       "opened": "2026-12-03",
-      "last_update": "2026-12-04",
-      "n_msgs": 6,
+      "last_update": "2026-12-07",
+      "n_msgs": 8,
       "portal_link": "https://community.sprinklr.com/support/requests/4113036",
       "gmail_link": "https://mail.google.com/mail/?authuser=harsh@premium-blend.com#all/thread-f:1883593837351533105",
-      "evidence": "Hi Francis, We could see that API sent us the incorrect flag. Can you please let us know if this impacting multiple posts or it was just for one of the post? Be",
+      "evidence": "Re: Netflix: Unexpected Timeline Visibility Setting Hi Francis, Thank you for the additional example. We checked the second post, and it has the same value as t",
       "needs_review": false,
       "source": "Auto",
-      "days_open": 4,
-      "days_idle": 3
+      "days_open": 5,
+      "days_idle": 1
     }
   ]
 }
